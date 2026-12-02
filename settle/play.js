@@ -40,7 +40,7 @@
     const p = G.parse(LEVELS[n].map);
     L = p.level; S = p.state;
     board.style.setProperty('--w', L.w); board.style.setProperty('--h', L.h);
-    board.setAttribute('aria-label', 'Level ' + (n + 1) + ' of ' + LEVELS.length + ': ' + LEVELS[n].title + '. Tilt with the arrow keys.');
+    board.setAttribute('aria-label', 'Level ' + (n + 1) + ' of ' + LEVELS.length + ': ' + LEVELS[n].title + '. Move with the arrow keys.');
     drawTiles(S.tiles);
     things.innerHTML = '';
     els = S.objs.map((o) => {
