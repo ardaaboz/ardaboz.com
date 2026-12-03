@@ -35,7 +35,7 @@ window.I18N_TR = {
 
   "pr.title": "Diğer projeler",
   "settle.m": "Android oyunu, yakında Google Play'de",
-  "settle.d": "Sakin bir bulmaca: parmağınızı kaydırıyorsunuz, serbest olan her şey aynı anda o yöne kayıyor. Elle yapılmış 235 seviye, her biri yayımlanmadan önce bir çözücüyle çözülebildiği kanıtlanmış; müzik her bölümün tonunda canlı besteleniyor. Ücretsiz, az reklamlı.",
+  "settle.d": "Sakin bir bulmaca: parmağınızı kaydırıyorsunuz, serbest olan her şey aynı anda o yöne kayıyor. 235 seviye; her biri yayımlanmadan önce bir çözücüyle çözülebildiği kanıtlanmış; müzik her bölümün tonunda canlı besteleniyor. Ücretsiz, az reklamlı.",
   "settle.link": "İlk seviyeleri oynayın",
   "evn.name": "Ev Nöbetçisi",
   "evn.d": "Belgrad'daki üç kiralık ilan sitesini beş dakikada bir tarayan, yeni daireleri puanlayıp en uygunlarını Telegram'a gönderen bir bot.",
